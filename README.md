@@ -1,5 +1,5 @@
-- 👋 Hi, I’m @Laysiakas
-- 👀 I’m interested in everything and nothing at the same time
+Hi, I’m @Laysiakas
+I’m interested in everything and nothing at the same time
 
 <!---
 Laysiakas/Laysiakas is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
